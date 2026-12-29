@@ -29,9 +29,9 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
-      - uses: loonghao/vx@v0.9.33
+      - uses: vx-org/vx@v0.9.42
         with:
-          version: "0.9.33"
+          version: "0.9.42"
           cache: false
       - name: Build without publishing
         run: vx cargo build --release -p clawup --target ${{ matrix.target }}
